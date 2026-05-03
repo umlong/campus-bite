@@ -1,0 +1,239 @@
+[
+  {
+    "name": "Grilled Chicken & Rice",
+    "prep_minutes": 5,
+    "cook_minutes": 20,
+    "cost_per_serving": 5.50,
+    "servings": 2,
+    "diet": "omnivore",
+    "allergens": "",
+    "ingredients": [
+      {"name": "Chicken Breast", "quantity_g": 150},
+      {"name": "Brown Rice", "quantity_g": 100},
+      {"name": "Broccoli", "quantity_g": 100},
+      {"name": "Olive Oil", "quantity_g": 15},
+      {"name": "Garlic", "quantity_g": 10}
+    ]
+  },
+  {
+    "name": "Spaghetti Carbonara",
+    "prep_minutes": 5,
+    "cook_minutes": 15,
+    "cost_per_serving": 4.50,
+    "servings": 2,
+    "diet": "omnivore",
+    "allergens": "gluten,eggs,dairy",
+    "ingredients": [
+      {"name": "Pasta", "quantity_g": 100},
+      {"name": "Egg", "quantity_g": 50},
+      {"name": "Cheddar Cheese", "quantity_g": 50},
+      {"name": "Ground Turkey", "quantity_g": 100},
+      {"name": "Olive Oil", "quantity_g": 10}
+    ]
+  },
+  {
+    "name": "Quinoa Buddha Bowl",
+    "prep_minutes": 10,
+    "cook_minutes": 15,
+    "cost_per_serving": 6.00,
+    "servings": 2,
+    "diet": "vegan",
+    "allergens": "",
+    "ingredients": [
+      {"name": "Quinoa", "quantity_g": 100},
+      {"name": "Chickpeas", "quantity_g": 100},
+      {"name": "Spinach", "quantity_g": 50},
+      {"name": "Bell Pepper", "quantity_g": 75},
+      {"name": "Avocado", "quantity_g": 100},
+      {"name": "Lemon", "quantity_g": 20}
+    ]
+  },
+  {
+    "name": "Salmon with Asparagus",
+    "prep_minutes": 5,
+    "cook_minutes": 15,
+    "cost_per_serving": 9.00,
+    "servings": 2,
+    "diet": "omnivore",
+    "allergens": "fish",
+    "ingredients": [
+      {"name": "Salmon", "quantity_g": 150},
+      {"name": "Broccoli", "quantity_g": 100},
+      {"name": "Olive Oil", "quantity_g": 15},
+      {"name": "Garlic", "quantity_g": 10},
+      {"name": "Lemon", "quantity_g": 20}
+    ]
+  },
+  {
+    "name": "Tofu Stir Fry",
+    "prep_minutes": 10,
+    "cook_minutes": 15,
+    "cost_per_serving": 4.00,
+    "servings": 2,
+    "diet": "vegan",
+    "allergens": "soy",
+    "ingredients": [
+      {"name": "Tofu", "quantity_g": 200},
+      {"name": "Bell Pepper", "quantity_g": 100},
+      {"name": "Mushroom", "quantity_g": 100},
+      {"name": "Garlic", "quantity_g": 10},
+      {"name": "Olive Oil", "quantity_g": 20}
+    ]
+  },
+  {
+    "name": "Black Bean Burrito Bowl",
+    "prep_minutes": 10,
+    "cook_minutes": 10,
+    "cost_per_serving": 3.50,
+    "servings": 2,
+    "diet": "vegan",
+    "allergens": "",
+    "ingredients": [
+      {"name": "Black Beans", "quantity_g": 200},
+      {"name": "Brown Rice", "quantity_g": 100},
+      {"name": "Bell Pepper", "quantity_g": 100},
+      {"name": "Onion", "quantity_g": 50},
+      {"name": "Avocado", "quantity_g": 100}
+    ]
+  },
+  {
+    "name": "Greek Chicken Salad",
+    "prep_minutes": 15,
+    "cook_minutes": 5,
+    "cost_per_serving": 5.00,
+    "servings": 2,
+    "diet": "omnivore",
+    "allergens": "dairy",
+    "ingredients": [
+      {"name": "Chicken Breast", "quantity_g": 120},
+      {"name": "Spinach", "quantity_g": 100},
+      {"name": "Tomato", "quantity_g": 100},
+      {"name": "Cheddar Cheese", "quantity_g": 50},
+      {"name": "Olive Oil", "quantity_g": 15}
+    ]
+  },
+  {
+    "name": "Beef Tacos",
+    "prep_minutes": 10,
+    "cook_minutes": 15,
+    "cost_per_serving": 5.50,
+    "servings": 2,
+    "diet": "omnivore",
+    "allergens": "",
+    "ingredients": [
+      {"name": "Ground Beef", "quantity_g": 150},
+      {"name": "Onion", "quantity_g": 75},
+      {"name": "Tomato", "quantity_g": 100},
+      {"name": "Bell Pepper", "quantity_g": 75},
+      {"name": "Garlic", "quantity_g": 10}
+    ]
+  },
+  {
+    "name": "Sweet Potato Buddha Bowl",
+    "prep_minutes": 10,
+    "cook_minutes": 20,
+    "cost_per_serving": 4.50,
+    "servings": 2,
+    "diet": "vegetarian",
+    "allergens": "dairy",
+    "ingredients": [
+      {"name": "Sweet Potato", "quantity_g": 200},
+      {"name": "Chickpeas", "quantity_g": 100},
+      {"name": "Spinach", "quantity_g": 50},
+      {"name": "Greek Yogurt", "quantity_g": 100},
+      {"name": "Olive Oil", "quantity_g": 15}
+    ]
+  },
+  {
+    "name": "Mushroom Risotto",
+    "prep_minutes": 10,
+    "cook_minutes": 25,
+    "cost_per_serving": 6.50,
+    "servings": 2,
+    "diet": "vegetarian",
+    "allergens": "dairy",
+    "ingredients": [
+      {"name": "Brown Rice", "quantity_g": 150},
+      {"name": "Mushroom", "quantity_g": 150},
+      {"name": "Cheddar Cheese", "quantity_g": 50},
+      {"name": "Onion", "quantity_g": 50},
+      {"name": "Olive Oil", "quantity_g": 20}
+    ]
+  },
+  {
+    "name": "Tuna Salad",
+    "prep_minutes": 15,
+    "cook_minutes": 0,
+    "cost_per_serving": 4.00,
+    "servings": 2,
+    "diet": "omnivore",
+    "allergens": "fish",
+    "ingredients": [
+      {"name": "Spinach", "quantity_g": 100},
+      {"name": "Tomato", "quantity_g": 100},
+      {"name": "Carrot", "quantity_g": 100},
+      {"name": "Olive Oil", "quantity_g": 15}
+    ]
+  },
+  {
+    "name": "Egg Fried Rice",
+    "prep_minutes": 10,
+    "cook_minutes": 10,
+    "cost_per_serving": 3.50,
+    "servings": 2,
+    "diet": "omnivore",
+    "allergens": "eggs",
+    "ingredients": [
+      {"name": "Brown Rice", "quantity_g": 150},
+      {"name": "Egg", "quantity_g": 100},
+      {"name": "Carrot", "quantity_g": 75},
+      {"name": "Onion", "quantity_g": 50},
+      {"name": "Olive Oil", "quantity_g": 20}
+    ]
+  },
+  {
+    "name": "Vegetable Soup",
+    "prep_minutes": 10,
+    "cook_minutes": 30,
+    "cost_per_serving": 2.50,
+    "servings": 4,
+    "diet": "vegan",
+    "allergens": "",
+    "ingredients": [
+      {"name": "Tomato", "quantity_g": 200},
+      {"name": "Carrot", "quantity_g": 150},
+      {"name": "Onion", "quantity_g": 100},
+      {"name": "Spinach", "quantity_g": 100},
+      {"name": "Garlic", "quantity_g": 20}
+    ]
+  },
+  {
+    "name": "Grilled Turkey Burger",
+    "prep_minutes": 5,
+    "cook_minutes": 12,
+    "cost_per_serving": 5.00,
+    "servings": 2,
+    "diet": "omnivore",
+    "allergens": "",
+    "ingredients": [
+      {"name": "Ground Turkey", "quantity_g": 200},
+      {"name": "Tomato", "quantity_g": 100},
+      {"name": "Onion", "quantity_g": 50},
+      {"name": "Garlic", "quantity_g": 10}
+    ]
+  },
+  {
+    "name": "Avocado Toast",
+    "prep_minutes": 5,
+    "cook_minutes": 3,
+    "cost_per_serving": 3.00,
+    "servings": 2,
+    "diet": "vegetarian",
+    "allergens": "gluten,eggs",
+    "ingredients": [
+      {"name": "Avocado", "quantity_g": 100},
+      {"name": "Tomato", "quantity_g": 75},
+      {"name": "Lemon", "quantity_g": 15}
+    ]
+  }
+]

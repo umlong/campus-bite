@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes slideIn {
+  from {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s ease-out;
+}
+
+@layer components {
+  .card {
+    @apply bg-cream-50 rounded-lg shadow-card border border-warmgray-300 transition;
+  }
+
+  .card-hover {
+    @apply hover:shadow-card-hover hover:border-warmgray-400;
+  }
+
+  .card-interactive {
+    @apply bg-cream-50 rounded-lg shadow-card border border-warmgray-300 transition hover:shadow-card-hover cursor-pointer;
+  }
+
+  .btn-primary {
+    @apply px-4 py-2 bg-taupe-600 text-cream-50 rounded font-medium shadow-card hover:shadow-card-hover hover:bg-taupe-700 transition disabled:opacity-50;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 bg-cream-50 text-taupe-600 rounded font-medium shadow-card hover:shadow-card-hover border border-taupe-600 transition;
+  }
+
+  .input-field {
+    @apply w-full px-3 py-2 border border-warmgray-300 rounded bg-cream-50 text-warmblack placeholder-warmgray-500 focus:outline-none focus:border-taupe-600 focus:ring-1 focus:ring-taupe-600;
+  }
+
+  .label-text {
+    @apply block text-sm font-medium text-warmblack;
+  }
+}
